@@ -2,6 +2,8 @@
 
 **[进入在线检索](https://lostinsep.github.io/mymuji-archive/)**
 
+**AI 创作**　[谁写下了「一辈子」？——两团的故事怎样写成](https://lostinsep.github.io/mymuji-archive/story.html)
+
 收录制作组访谈、逐话评论节目、制作人员发言和相关报道，按来源和时间整理，供读者查阅、核对与引用。
 
 ## 整理理念
