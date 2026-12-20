@@ -2,7 +2,6 @@
 
 **[进入在线检索](https://lostinsep.github.io/mymuji-archive/)**
 
-**AI 创作**　[谁写下了「一辈子」？——两团的故事怎样写成](https://lostinsep.github.io/mymuji-archive/story.html)
 
 收录制作组访谈、逐话评论节目、制作人员发言和相关报道，按来源和时间整理，供读者查阅、核对与引用。
 
@@ -27,3 +26,5 @@
 - `index.html` 是可独立使用的完整检索页。
 - [entries.json](entries.json) 是可编辑的条目数据。修改后需同步更新 HTML 内的条目数据和相关存档。
 - 保持既有编号稳定，避免已有引用失效。
+
+## 小甜点 [谁写下了「一辈子」？——两团的故事怎样写成](https://lostinsep.github.io/mymuji-archive/story.html)  **Astra6.3 创作，不反映事实**
