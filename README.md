@@ -27,4 +27,5 @@
 - [entries.json](entries.json) 是可编辑的条目数据。修改后需同步更新 HTML 内的条目数据和相关存档。
 - 保持既有编号稳定，避免已有引用失效。
 
-## 小甜点 [谁写下了「一辈子」？——两团的故事怎样写成](https://lostinsep.github.io/mymuji-archive/story.html)  **Astra6.3 创作，不反映事实**
+## 小甜点
+[谁写下了「一辈子」？——两团的故事怎样写成](https://lostinsep.github.io/mymuji-archive/story.html)  Astra6.3 创作，不反映事实
